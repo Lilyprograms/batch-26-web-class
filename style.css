@@ -54,3 +54,21 @@
     text-decoration: none;
     
 }
+
+.git-div{
+    text-align: center;
+    width: 100%;
+
+}
+
+.git-div h2{
+    font-size: 25px;
+    font-weight: 400;
+    color: blue;
+}
+
+.git-div p{
+    font-size: 18px;
+    line-height: 1.7;
+    color: black;
+}
