@@ -4,3 +4,34 @@
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
 }
+
+.git-test{
+    padding: 20px;
+}
+
+.git-test h1{
+    color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.git-test p{
+    margin-bottom: 20px;
+    color: black
+}
+
+.git-test-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.git-test-flex{
+    color: gray;
+}
+
+.git-test-flex h3{
+    color: aqua;
+}
