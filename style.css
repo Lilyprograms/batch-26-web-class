@@ -1,6 +1,41 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.lydia_nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  padding: 10px;
+  box-shadow: 2px 2px 10px rgba(218, 218, 218, 0.5);
+}
+.lydia_nav ul {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  list-style: none;
+}
+.lydia_nav a {
+  text-decoration: none;
+  color: black;
+}
+.lydia_section {
+  min-height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(227, 227, 227, 0.9);
+}
+.lydia_content {
+  text-align: center;
+}
+.lydia_content h3 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.lydia_content p {
+  color: gray;
 }
