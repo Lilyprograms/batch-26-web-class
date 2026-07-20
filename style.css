@@ -4,3 +4,22 @@
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
 }
+
+.zoro-box{
+    display: flex;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.zoro-text{
+    justify-content: center;
+    text-align: center;
+}
+.zoro-box h1{
+    color: blue;
+    margin-bottom: 15px;
+
+}
+.zoro-text p:hover{
+    color: red;
+
+}
