@@ -39,3 +39,18 @@
 .lydia_content p {
   color: gray;
 }
+.collab{
+    background-color: #f2f2f2;
+    color: green;
+    font-weight: bold;
+    padding: 20px
+}
+
+.nav-section{
+    background-color: #333;
+    justify-content: right;
+    color: aqua;
+    display: flex;
+    text-decoration: none;
+    
+}
