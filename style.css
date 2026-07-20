@@ -164,5 +164,14 @@
 }
 .zoro-text p:hover{
     color: red;
+}
 
+section {
+  width: 100%;
+}
+
+.one {
+  color: red;
+  text-align: center;
+  font-size: 40px;
 }
